@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Football Team App</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="code.js" defer></script>
+</head>
+
+<body>
+
+    <h1>Nombre de Equipo</h1>
+    <br><br>
+
+    <!-- PLANTILLA -->
+    
+
+<div>
+    <h2>Plantilla</h2>
+    <form onsubmit="aniadirJugador(); return false;">
+
+        <label for="nombreJugador">Nombre:</label>
+        <input type="text" id="nombreJugador" name="nombreJugador">
+
+        <br><br>
+
+        <label for="dorsal">Dorsal:</label>
+        <input type="number" id="dorsal" name="dorsal">
+
+        <br><br>
+
+        <label for="posicion">Posición:</label>
+
+        <select name="posicion" id="posicion">
+
+            <option value="" selected disabled>
+                Selecciona una posición
+            </option>
+
+            <option value="portero">Portero</option>
+            <option value="defensa_central">Defensa central</option>
+
+            <option value="lateral">Lateral</option>
+            <option value="lateral_izquierdo">Lateral izquierdo</option>
+            <option value="lateral_derecho">Lateral derecho</option>
+
+            <option value="mediocentro">Mediocentro</option>
+            <option value="mediocentro_defensivo">Mediocentro defensivo</option>
+            <option value="mediocentro_ofensivo">Mediocentro ofensivo</option>
+
+            <option value="centrocampista">Centrocampista</option>
+
+            <option value="extremo">Extremo</option>
+            <option value="extremo_derecho">Extremo derecho</option>
+            <option value="extremo_izquierdo">Extremo izquierdo</option>
+
+            <option value="mediapunta">Mediapunta</option>
+            <option value="delantero_centro">Delantero centro</option>
+
+        </select>
+
+        <br><br>
+
+        <button type="submit">Añadir Jugador</button>
+
+    </form>
+
+    </div>
+
+    <ul id="listaJugadores"></ul>
+
+<div>
+    <!-- EVENTOS -->
+    <h2>Eventos</h2>
+
+    <label for="tipoEvento">Tipo:</label>
+
+    <select id="tipoEvento">
+
+        <option value="">Selecciona un tipo</option>
+        <option value="entrenamiento">Entrenamiento</option>
+        <option value="partido">Partido</option>
+
+    </select>
+
+    <br><br>
+
+    <label for="fechaEvento">Fecha:</label>
+    <input type="date" id="fechaEvento">
+
+    <br><br>
+
+    <label for="horaEvento">Hora:</label>
+    <input type="time" id="horaEvento">
+
+    <br><br>
+
+    <button type="button" onclick="aniadirEvento()">
+        Añadir evento
+    </button>
+</div>
+    <div id="listaEventos"></div>
+
+</body>
+
+</html>
